@@ -4,9 +4,9 @@
 
 The owner accepted the recruiter / prospective-supervisor review and requested completion. This update retains the light visual style, Times New Roman, personal-homepage-first structure and example behavior. The content authorization supersedes the previous visual-only boundary.
 
-### Positioning and public CV
+### Positioning and private CV sources
 
-The owner-supplied `Junming_Zhang_Academic_CV_Oct2026.docx` and `Junming_Zhang_Academic_CV_Nov2026_Revised.docx` support the education, employment, tools, languages, professional email and February 2026 start of independent AI research. The new two-page `assets/docs/Junming_Zhang_Public_CV.pdf` is a curated portfolio version, not an upload of either private original. Phone numbers, grades, student identifiers and unrelated private material are omitted. Its source is `scripts/build_public_cv.py`.
+The owner-supplied `Junming_Zhang_Academic_CV_Oct2026.docx` and `Junming_Zhang_Academic_CV_Nov2026_Revised.docx` support the education, employment, tools, languages, professional email and February 2026 start of independent AI research. The owner explicitly requested that the CV not be published. The public PDF, its generation source and all CV download links have therefore been removed from the current website/repository. CVs remain private source material for the background summary. Direct email contact and project evidence remain available.
 
 The hero connects quantity-surveying experience to designing and evaluating AI-assisted construction workflows. The four research directions pose future questions about information bottlenecks, traceability under change, expert corrections and cross-sector transfer. No current affiliation or doctoral enrollment is inferred.
 
