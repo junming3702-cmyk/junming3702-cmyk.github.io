@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafbf9">
+  <meta name="description" content="How can quantity surveyors compare costs and schedules before bidding? Explore two simulations and a machine learning pilot using incomplete BIM information.">
+  <meta property="og:title" content="BidWindow · Predictive 5D BIM · Junming Zhang">
+  <meta property="og:description" content="How can quantity surveyors compare costs and schedules before bidding? Explore two simulations and a machine learning pilot using incomplete BIM information.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://junming3702-cmyk.github.io/bidwindow.html">
+  <title>BidWindow · Predictive 5D BIM · Junming Zhang</title>
+  <link rel="icon" type="image/webp" href="assets/tom-avatar.webp">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-v2.css">
+  <link rel="stylesheet" href="styles-profile.css?v=20261127">
+  <link rel="stylesheet" href="styles-light.css?v=20261128-evidence">
+  <link rel="stylesheet" href="bidwindow.css?v=20261223">
+  <script src="script.js?v=20261127-profile" defer></script>
+</head>
+<body class="project-page supporting-project bw-page">
+  <div class="scene-backdrop" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html#home" aria-label="Junming Zhang, home"><span class="brand-mark"><span class="monogram">Tom</span><img class="tom-avatar" src="assets/tom-avatar.webp" alt="Tom avatar" width="44" height="44"></span><span class="brand-name">Junming Zhang<small>Construction · Digital methods · Applied AI</small></span></a>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#project">Selected work</a><a href="mailto:junming3702@gmail.com">Email</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="detail-back wrap"><a class="text-link" href="index.html#bidwindow">Back to selected work</a><span>December 2026</span></div>
+    <section class="project-section wrap" aria-labelledby="project-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Predictive 5D BIM · Research prototype</p>
+          <h1 id="project-title">BidWindow</h1>
+          <p class="bw-question">How much should a contractor spend now to reduce the risk of rework later?</p>
+        </div>
+        <div class="project-status">
+          <p>At bid time, a quantity surveyor may have just one incomplete building model, a schedule and contract terms. I built a prototype linking building information modelling (BIM) to costs and dates so the surveyor can compare options before committing to one.</p>
+          <p class="bw-jump"><a class="text-link" href="#scenarios">Compare options</a><a class="text-link" href="#evidence">Engineering checks</a><a class="text-link" href="#prediction">Prediction pilot</a></p>
+        </div>
+      </div>
+
+      <section id="scenarios" aria-labelledby="scenario-title" class="bw-block">
+        <p class="eyebrow">Controlled simulation · Five construction options</p>
+        <h2 id="scenario-title">A 30 mm design change takes effect on day 12</h2>
+        <p class="bw-lead">A prefabricated component must fit an opening. Once the crew cuts the material, a change may force them to remake it. Switch the supply conditions to see how timing affects the same five options.</p>
+        <div class="bw-comparison">
+          <div class="example-tabs" role="tablist" aria-label="Supply conditions" hidden>
+            <button type="button" role="tab" id="standard-tab" aria-controls="standard">On-time supply</button>
+            <button type="button" role="tab" id="delayed-tab" aria-controls="delayed">Delayed supply</button>
+          </div>
+          <div class="bw-scenario" id="standard">
+            <table>
+              <caption>On-time supply · F035<span>Costs use simulated units. Handover and finish are days from the start.</span></caption>
+              <thead><tr><th scope="col">Option</th><th scope="col">Cost</th><th scope="col">Handover</th><th scope="col">Finish</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Original plan</th><td>9,000</td><td>17</td><td>18</td></tr>
+                <tr><th scope="row">Wait and resequence</th><td>9,100</td><td>18</td><td>19</td></tr>
+                <tr><th scope="row">Split the batch</th><td>9,190</td><td>19</td><td>20</td></tr>
+                <tr class="bw-highlight"><th scope="row">Adjustable tooling</th><td>5,970</td><td>16</td><td>18</td></tr>
+                <tr><th scope="row">Priority supply</th><td>9,150</td><td>17</td><td>18</td></tr>
+              </tbody>
+            </table>
+            <div class="bw-story">
+              <p class="eyebrow">Adjustable tooling vs original plan</p>
+              <h3>One day earlier at handover, same finish date</h3>
+              <p>The crew cuts on day 8. With adjustable tooling, it can adapt the part on day 12 and avoid a remake. Modelled cost falls by <strong>3,030 units</strong> and handover moves from day 17 to day 16.</p>
+              <p>Another work package runs through day 17. Both plans finish on day 18.</p>
+            </div>
+          </div>
+          <div class="bw-scenario" id="delayed">
+            <table>
+              <caption>Delayed supply · F077<span>Costs use simulated units. Handover and finish are days from the start.</span></caption>
+              <thead><tr><th scope="col">Option</th><th scope="col">Cost</th><th scope="col">Handover</th><th scope="col">Finish</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Original plan</th><td>5,600</td><td>20</td><td>21</td></tr>
+                <tr><th scope="row">Wait and resequence</th><td>5,800</td><td>20</td><td>21</td></tr>
+                <tr><th scope="row">Split the batch</th><td>5,790</td><td>20</td><td>21</td></tr>
+                <tr><th scope="row">Adjustable tooling</th><td>5,920</td><td>20</td><td>21</td></tr>
+                <tr class="bw-highlight"><th scope="row">Priority supply</th><td>9,350</td><td>18</td><td>19</td></tr>
+              </tbody>
+            </table>
+            <div class="bw-story">
+              <p class="eyebrow">Priority supply vs original plan</p>
+              <h3>Two days faster at a cost of 3,750 extra units</h3>
+              <p>With the delay, the crew receives the new dimensions before cutting on day 12. Priority supply lets the crew cut on day 10, so the same change now forces a remake.</p>
+              <p>The project still finishes two days earlier. The surveyor must decide whether those days justify the premium.</p>
+            </div>
+          </div>
+        </div>
+        <p class="bw-context"><strong>How typical were these cases?</strong> I tested 336 conditions across prefabricated components and pipework. Adjustable tooling reduced costs in 16 conditions and increased them in 320. Priority supply brought completion forward in 36. These counts describe the scenarios I tested. They do not estimate the odds on a live project.</p>
+      </section>
+
+      <section id="evidence" class="bw-block" aria-labelledby="checks-title">
+        <p class="eyebrow">My contribution · Engineering checks</p>
+        <h2 id="checks-title">What can change a decision?</h2>
+        <div class="bw-checks">
+          <article>
+            <h3>How quantities are recorded</h3>
+            <p>In a separate three-option simulation, splitting rows in a bill of quantities changed the model’s choice on 59 of 300 eligible plans. I represented construction activities and their dependencies as a graph and mapped bill items back to those activities. All 300 choices then held steady.</p>
+            <p>This tests stability under a formatting change. Whether the model picks the best plan is a separate question.</p>
+          </article>
+          <article>
+            <h3>How a design change is counted</h3>
+            <p>I checked six sample IFC files from openBIMdisk. In one revision, a window and its wall opening moved together by 2.5 metres. My method counted one move with zero net change in opening area.</p>
+            <p>The model records a change in geometry. Site records would be needed to establish whether crews had already installed the window.</p>
+          </article>
+          <article>
+            <h3>How work affects the schedule</h3>
+            <p>I analysed 4,218 activities in 68 historical DSLIB workbooks to examine reported progress and costs. Those records lack a verified link to the BIM version available at tender.</p>
+            <p>For the five-option simulation, I cross-checked two implementations. Their cost records, crew use and dates agreed on all 1,680 runs under the same assumptions.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="bw-block bw-pilot" id="prediction" aria-labelledby="pilot-title">
+        <div>
+          <p class="eyebrow">Predictive modelling · Controlled pilot</p>
+          <h2 id="pilot-title">Do past BIM revisions improve a new bid forecast?</h2>
+          <p>I fitted a hierarchical model to simulated project histories, first using work logs and then adding geometry from earlier BIM revisions. It estimated when changes might occur and how large they might be. Labour requirements and unit costs were fixed.</p>
+          <p>Each new bid supplied one incomplete BIM snapshot, a schedule and contract terms. I tested how well the model predicted differences in costs over time and handover dates between adjustable tooling and the original plan.</p>
+        </div>
+        <div class="bw-finding">
+          <p class="eyebrow">2,880 simulated test bids · 12 training runs</p>
+          <h3>Lower prediction loss in 7 of 12 runs</h3>
+          <p>Adding geometry reduced the combined prediction loss by <strong>8.63%</strong> across all test bids. Five runs got worse. The one-sided 95% lower bound on the reduction was <strong>−4.59%</strong>, so the result remains inconclusive.</p>
+          <p>The pilot did not meet the threshold for independent confirmation. Actual project savings remain untested.</p>
+        </div>
+      </section>
+      <div class="bw-next">
+        <p><strong>When might model history help?</strong> In an exploratory simulation, adding geometry reduced prediction loss by 51.23% when historical logs omitted dimensions. When those logs already contained exact dimensions, adding geometry made no difference.</p>
+        <p><strong>Next step for field validation.</strong> I need to match a contractor’s bid-time model and schedule with dated revisions, site instructions, actual costs and handover records on the same project. That would let me test forecasts against what the contractor knew and what happened next.</p>
+      </div>
+    </section>
+    <div class="detail-return wrap"><a class="button secondary" href="index.html#project">Explore other work</a><a class="text-link" href="mailto:junming3702@gmail.com?subject=BidWindow">Discuss BidWindow</a></div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><span>Junming Zhang · Tom</span><span>Construction · Digital methods · Applied AI</span><a href="index.html">Personal homepage</a></div></footer>
+</body>
+</html>

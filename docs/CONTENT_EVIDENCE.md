@@ -1,5 +1,19 @@
 # Content evidence and attribution
 
+## Construction decision support — 23 December 2026
+
+The BidWindow feature and [case study](../bidwindow.html) summarise completed research. The project is a research prototype. The examples use simulated cost units and days. No field savings, deployment, external audit or publication claim is made.
+
+| Check | Evidence and scope |
+| --- | --- |
+| Bill presentation, R5 | The ordinary split comparison uses the same 300 eligible plans from 320 new schedules across DC1 and VNR. The Lean model switched choices on 59 plans with the bill-row graph and on zero with a separate activity graph and quantity mapping. Each chart has 25 columns and 12 rows. This test used three options and measures stability. |
+| Record checks, R14 | The 68 DSLIB workbooks cover 4,218 activities. Six openBIMdisk IFC samples support separate geometry checks, including a single 2.5 m relocation. The two sources do not form a matched set of bid inputs and field outcomes. |
+| Engineering simulation, R15b | The two implementations agree across 336 conditions and five actions. The tables use F035 and F077 in the scenario matrix, actions A0–A4, total cost in model units, handover day and finish day. The highlighted rows illustrate specific trade-offs. Both implementations share assumptions. |
+| Prediction pilot, R16 | The primary comparison adds historical geometry to work logs. Twelve runs of 240 simulated test bids compare the predicted cost and handover differences between adjustable tooling and the original plan. Pooled loss fell 8.63%, with a one-sided 95% lower bound of −4.59% and improvement in seven runs. Independent confirmation has not begun. |
+| Exploratory controls, R16 | Changing the dimensions available in historical logs produced a 51.23% loss reduction with dimensions omitted and 0% with exact dimensions. These controls are distinct from the primary mixed-log test. |
+
+The [additional tender-review checks](../tendering.html#review-cases) are a separate 12 December evaluation design. All 16 bilingual input cases have expected outcomes. No tested system scores are attributed to them. The example of a correct verdict citing a rule for a different duty follows the A3 scoring key.
+
 ## Portfolio evidence improvements — 28 November 2026
 
 The owner accepted the recruiter / prospective-supervisor review and requested completion. This update retains the light visual style, Times New Roman, personal-homepage-first structure and example behavior. The content authorization supersedes the previous visual-only boundary.

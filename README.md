@@ -5,12 +5,13 @@ English portfolio for applied AI roles and PhD opportunities, published at <http
 ## Pages and materials
 
 - [`index.html`](index.html): personal positioning, education, quantity-surveying experience, four research directions, selected projects, methods and direct contact.
-- [`tendering.html`](tendering.html): independent AI-project contributions, separate IPV01 outcomes, public synthetic examples and implementation evidence.
+- [`bidwindow.html`](bidwindow.html) presents a predictive 5D BIM research prototype, two interactive supply scenarios, engineering checks and a controlled prediction pilot.
+- [`tendering.html`](tendering.html) covers the independent AI project, IPV01 outcomes, public examples and a separate bilingual evaluation design.
 - [`bim-vr.html`](bim-vr.html): individual MSc dissertation and interactive-prototype brief; demonstration materials are not yet public.
 - [`qgis.html`](qgis.html): co-authored Community Living Circle study, original maps, historical findings and source-verified individual contribution.
 - [Coursework report excerpts](assets/docs/Community_Living_Circle_Report_Excerpts.pdf): selected original pages with attribution and contribution table.
 
-The manuscript remains submitted and private. Task-level IPV01 records are not public. Functional tests, synthetic retrieval results and practitioner appraisal are distinct evidence types. Example tabs remain readable without JavaScript; legacy project anchors redirect to the tendering case study.
+The tender-review manuscript remains submitted and private. Task-level IPV01 records are not public. BidWindow is ongoing research. Its simulations, historical data checks and pilot predictions answer separate questions. Both project pages remain readable without JavaScript. Legacy project anchors redirect to the tendering case study.
 
 ## Development
 
