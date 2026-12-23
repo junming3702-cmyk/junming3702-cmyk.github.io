@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 430" role="img" aria-labelledby="tendering-arch-title tendering-arch-desc">
+  <title id="tendering-arch-title">System architecture for evidence-grounded construction tender pre-review</title>
+  <desc id="tendering-arch-desc">Five-stage pipeline: tender inputs with visibility tracking, ordered L1 to L4 authority retrieval using BM25 and dense ranking, source-bound reasoning at temperature 0.1, deterministic release gates checking locators, eligibility and gaps, and structured review records appraised by practitioners.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#416656"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8d5a3b"/>
+    </marker>
+    <style>
+      .bg { fill: #fafbf9; }
+      .panel { fill: #ffffff; stroke: #c6d4c9; stroke-width: 1.25; }
+      .panel-tint { fill: #eef3ec; stroke: #b4c7b8; stroke-width: 1.25; }
+      .panel-hold { fill: #f9f3ee; stroke: #cfa993; stroke-width: 1.25; stroke-dasharray: 4 3; }
+      .eyebrow { font-family: 'Times New Roman', Times, serif; font-size: 11px; letter-spacing: 1.1px; fill: #416656; text-transform: uppercase; }
+      .title { font-family: 'Times New Roman', Times, serif; font-size: 16px; font-weight: 700; fill: #20302f; }
+      .body { font-family: 'Times New Roman', Times, serif; font-size: 13px; fill: #3c4945; }
+      .muted { font-family: 'Times New Roman', Times, serif; font-size: 11.5px; fill: #5d6c65; }
+      .metric { font-family: 'Times New Roman', Times, serif; font-size: 12.5px; font-weight: 700; fill: #2f5443; }
+      .hold-title { font-family: 'Times New Roman', Times, serif; font-size: 13px; font-weight: 700; fill: #8d5a3b; }
+      .chip { fill: #f1f5ef; stroke: #cbd8cc; stroke-width: 1; }
+      .chip-text { font-family: 'Times New Roman', Times, serif; font-size: 11.5px; fill: #355547; }
+      .flow { fill: none; stroke: #416656; stroke-width: 1.75; }
+      .flow-hold { fill: none; stroke: #8d5a3b; stroke-width: 1.5; stroke-dasharray: 4 3; }
+      .divider { stroke: #d5ded7; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="840" height="430" rx="6"/>
+
+  <!-- Header strip -->
+  <text x="28" y="34" class="eyebrow">System Architecture · Verified Repository Pipeline</text>
+  <text x="812" y="34" text-anchor="end" class="muted">125 unittest checks passed (26 Nov 2026)</text>
+  <line x1="28" y1="46" x2="812" y2="46" class="divider"/>
+
+  <!-- Stage 1: Inputs & Visibility -->
+  <rect x="28" y="68" width="166" height="162" rx="6" class="panel"/>
+  <text x="42" y="92" class="eyebrow">01 · Inputs</text>
+  <text x="42" y="114" class="title">Tender &amp; Source</text>
+  <text x="42" y="132" class="title">Visibility</text>
+  <text x="42" y="156" class="body">• Tender excerpts</text>
+  <text x="42" y="175" class="body">• Page / block locators</text>
+  <text x="42" y="194" class="body">• Unparsed charts kept</text>
+  <text x="51" y="211" class="muted">separate (pending)</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="194" y1="149" x2="220" y2="149" class="flow" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2: Ordered Authority Retrieval -->
+  <rect x="224" y="68" width="186" height="162" rx="6" class="panel-tint"/>
+  <text x="238" y="92" class="eyebrow">02 · Retrieval</text>
+  <text x="238" y="114" class="title">L1–L4 Authority</text>
+  <text x="238" y="132" class="title">Cascade RAG</text>
+  <text x="238" y="156" class="body">• Eligibility by legal tier</text>
+  <text x="238" y="175" class="body">• Within-level BM25 +</text>
+  <text x="247" y="192" class="body">dense hybrid ranking</text>
+  <rect x="238" y="201" width="158" height="20" rx="3" class="chip"/>
+  <text x="317" y="215" text-anchor="middle" class="chip-text">98.08% Hit@5 · 0.9135 MRR</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="410" y1="149" x2="436" y2="149" class="flow" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3: Source-Bound Reasoning -->
+  <rect x="440" y="68" width="168" height="162" rx="6" class="panel"/>
+  <text x="454" y="92" class="eyebrow">03 · Reasoning</text>
+  <text x="454" y="114" class="title">Source-Bound</text>
+  <text x="454" y="132" class="title">Assessment</text>
+  <text x="454" y="156" class="body">• Evidence-constrained</text>
+  <text x="463" y="173" class="body">prompts (temp = 0.1)</text>
+  <text x="454" y="193" class="body">• Drafts task-bound</text>
+  <text x="463" y="210" class="body">candidate findings</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="608" y1="149" x2="634" y2="149" class="flow" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4: Deterministic Release Gates -->
+  <rect x="638" y="68" width="174" height="162" rx="6" class="panel-tint"/>
+  <text x="652" y="92" class="eyebrow">04 · Control Layer</text>
+  <text x="652" y="114" class="title">Deterministic</text>
+  <text x="652" y="132" class="title">Release Gates</text>
+  <text x="652" y="156" class="body">• Source locator check</text>
+  <text x="652" y="175" class="body">• Citation eligibility</text>
+  <text x="652" y="194" class="body">• Strict gap &amp; abstention</text>
+  <text x="661" y="211" class="body">protocol</text>
+
+  <!-- Down arrows from Stage 4 -->
+  <path d="M 692 230 L 692 256 L 230 256 L 230 278" class="flow-hold" marker-end="url(#arrow-muted)"/>
+  <line x1="726" y1="230" x2="726" y2="278" class="flow" marker-end="url(#arrow)"/>
+
+  <!-- Hold Branch (Left Bottom) -->
+  <rect x="28" y="282" width="382" height="122" rx="6" class="panel-hold"/>
+  <text x="44" y="305" class="hold-title">HOLD / ABSTAIN BRANCH · UNRESOLVED EVIDENCE</text>
+  <text x="44" y="328" class="body">Triggered when citations are unregistered, confirmation is missing,</text>
+  <text x="44" y="347" class="body">or required charts / documents remain unread.</text>
+  <rect x="44" y="363" width="176" height="24" rx="3" fill="#ffffff" stroke="#cfa993"/>
+  <text x="132" y="379" text-anchor="middle" class="hold-title" style="font-size: 11px;">requires_human_legal_review</text>
+  <rect x="230" y="363" width="164" height="24" rx="3" fill="#ffffff" stroke="#cfa993"/>
+  <text x="312" y="379" text-anchor="middle" class="hold-title" style="font-size: 11px;">partially_observed_review</text>
+
+  <!-- Release Branch (Right Bottom) -->
+  <rect x="436" y="282" width="376" height="122" rx="6" class="panel"/>
+  <text x="452" y="305" class="eyebrow">05 · Delivered Record &amp; Human Appraisal (IPV01)</text>
+  <text x="452" y="327" class="title">Inspectable Pre-Review Record</text>
+  <text x="452" y="349" class="body">Bound locators + 5-dimension practitioner appraisal &amp; dispositions.</text>
+  <rect x="452" y="363" width="106" height="26" rx="3" class="chip"/>
+  <text x="505" y="380" text-anchor="middle" class="metric">24 / 30 delivered</text>
+  <rect x="566" y="363" width="114" height="26" rx="3" class="chip"/>
+  <text x="623" y="380" text-anchor="middle" class="metric">23 / 24 traceable</text>
+  <rect x="688" y="363" width="108" height="26" rx="3" class="chip"/>
+  <text x="742" y="380" text-anchor="middle" class="metric">21 &amp; 16 accepted</text>
+</svg>

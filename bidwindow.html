@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fafbf9">
-  <meta name="description" content="How can quantity surveyors compare costs and schedules before bidding? Explore two simulations and a machine learning pilot using incomplete BIM information.">
+  <meta name="description" content="How can quantity surveyors compare costs and schedules before bidding? Explore BidWindow: an activity-graph 5D BIM simulator and machine learning pilot.">
   <meta property="og:title" content="BidWindow · Predictive 5D BIM · Junming Zhang">
-  <meta property="og:description" content="How can quantity surveyors compare costs and schedules before bidding? Explore two simulations and a machine learning pilot using incomplete BIM information.">
+  <meta property="og:description" content="How can quantity surveyors compare costs and schedules before bidding? Explore BidWindow: an activity-graph 5D BIM simulator and machine learning pilot.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://junming3702-cmyk.github.io/bidwindow.html">
   <title>BidWindow · Predictive 5D BIM · Junming Zhang</title>
@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="styles-v2.css">
   <link rel="stylesheet" href="styles-profile.css?v=20261127">
-  <link rel="stylesheet" href="styles-light.css?v=20261128-evidence">
+  <link rel="stylesheet" href="styles-light.css?v=20261223-applied-ai">
   <link rel="stylesheet" href="bidwindow.css?v=20261223">
   <script src="script.js?v=20261127-profile" defer></script>
 </head>
@@ -23,12 +23,12 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html#home" aria-label="Junming Zhang, home"><span class="brand-mark"><span class="monogram">Tom</span><img class="tom-avatar" src="assets/tom-avatar.webp" alt="Tom avatar" width="44" height="44"></span><span class="brand-name">Junming Zhang<small>Construction · Digital methods · Applied AI</small></span></a>
-      <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#project">Selected work</a><a href="mailto:junming3702@gmail.com">Email</a></nav>
+      <a class="brand" href="index.html#home" aria-label="Junming Zhang, home"><span class="brand-mark"><span class="monogram">Tom</span><img class="tom-avatar" src="assets/tom-avatar.webp" alt="Tom avatar" width="44" height="44"></span><span class="brand-name">Junming Zhang<small>Applied AI · Construction · Digital methods</small></span></a>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#project">Work</a><a href="index.html#research">Research</a><a href="mailto:junming3702@gmail.com?subject=BidWindow%20enquiry">Email</a><a class="nav-github" href="https://github.com/junming3702-cmyk">GitHub</a></nav>
     </div>
   </header>
   <main id="main">
-    <div class="detail-back wrap"><a class="text-link" href="index.html#bidwindow">Back to selected work</a><span>December 2026</span></div>
+    <div class="detail-back wrap"><a class="text-link" href="index.html#project">Back to selected work</a><span>Research prototype · Dec 2026</span></div>
     <section class="project-section wrap" aria-labelledby="project-title">
       <div class="section-heading">
         <div>
@@ -38,9 +38,18 @@
         </div>
         <div class="project-status">
           <p>At bid time, a quantity surveyor may have just one incomplete building model, a schedule and contract terms. I built a prototype linking building information modelling (BIM) to costs and dates so the surveyor can compare options before committing to one.</p>
-          <p class="bw-jump"><a class="text-link" href="#scenarios">Compare options</a><a class="text-link" href="#evidence">Engineering checks</a><a class="text-link" href="#prediction">Prediction pilot</a></p>
+          <p class="bw-jump"><a class="text-link" href="#workflow">System pipeline</a><a class="text-link" href="#scenarios">Compare options</a><a class="text-link" href="#evidence">Engineering checks</a><a class="text-link" href="#prediction">Prediction pilot</a></p>
         </div>
       </div>
+
+      <section id="workflow" aria-labelledby="workflow-title" class="bw-block">
+        <p class="eyebrow">System pipeline</p>
+        <h2 id="workflow-title">From an incomplete bid snapshot to option trade-offs</h2>
+        <figure class="diagram-figure">
+          <img src="assets/diagrams/bidwindow-pipeline.svg" alt="Four-stage BidWindow pipeline connecting incomplete BIM snapshots, schedules and BoQ to an activity dependency graph, a five-option change simulator verified across 336 conditions, a hierarchical risk pilot across 2,880 simulated bids, and cost versus handover decision tables" width="840" height="330" decoding="async">
+          <figcaption><span>End-to-end simulation and forecast workflow using simulated cost units and days.</span><a href="assets/diagrams/bidwindow-pipeline.svg">Open full-size diagram</a></figcaption>
+        </figure>
+      </section>
 
       <section id="scenarios" aria-labelledby="scenario-title" class="bw-block">
         <p class="eyebrow">Controlled simulation · Five construction options</p>
@@ -134,8 +143,8 @@
         <p><strong>Next step for field validation.</strong> I need to match a contractor’s bid-time model and schedule with dated revisions, site instructions, actual costs and handover records on the same project. That would let me test forecasts against what the contractor knew and what happened next.</p>
       </div>
     </section>
-    <div class="detail-return wrap"><a class="button secondary" href="index.html#project">Explore other work</a><a class="text-link" href="mailto:junming3702@gmail.com?subject=BidWindow">Discuss BidWindow</a></div>
+    <div class="detail-return wrap"><a class="button secondary" href="index.html#project">Explore other work</a><a class="text-link" href="mailto:junming3702@gmail.com?subject=BidWindow%20enquiry">Discuss BidWindow</a></div>
   </main>
-  <footer class="site-footer"><div class="wrap"><span>Junming Zhang · Tom</span><span>Construction · Digital methods · Applied AI</span><a href="index.html">Personal homepage</a></div></footer>
+  <footer class="site-footer"><div class="wrap"><span>Junming Zhang · Tom</span><span>Applied AI · Construction · Digital methods</span><a href="index.html#home">Personal homepage</a></div><p class="scene-credit wrap">Jiangnan water-town backdrop · AI-generated scene</p></footer>
 </body>
 </html>

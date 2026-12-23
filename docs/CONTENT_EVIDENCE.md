@@ -1,5 +1,13 @@
 # Content evidence and attribution
 
+## Applied AI-focused & PhD-compatible layout refresh — 23 December 2026
+
+Updated homepage structure, architecture diagrams, research-outputs listing, and site-wide UI consistency per owner instruction (Applied AI primary focus while retaining PhD readiness; private CV policy and Tom avatar/monogram preserved unchanged).
+
+- **Architecture diagrams:** Added `assets/diagrams/tendering-architecture.svg` (displayed on `index.html` and `tendering.html`) and `assets/diagrams/bidwindow-pipeline.svg` (displayed on `bidwindow.html`), strictly reflecting verified pipeline stages, test counts (125 unittest checks, 26 Nov 2026), IPV01 summary outcomes, and BidWindow simulation/pilot metrics already documented below. No new metrics, deployments, or unverified tools were introduced.
+- **Information architecture:** Reordered `index.html` to lead with flagship built systems (`tendering`, `bidwindow`), followed by `Capabilities & stack`, `Research outputs & doctoral agenda` (dedicated outputs list + three focused research pillars), `Background` (adding the already-documented `Feb 2026 – present` independent applied AI work), and `Opportunities`. Moved BIM–VR and QGIS into a compact supporting-work row.
+- **UI & consistency fixes:** Made `.site-header` opaque (`#fafbf9`) to eliminate scroll ghosting; unified header subtitles, GitHub links, footers, date formatting (`Mon YYYY`), `mailto:` subjects, and `aria-label` attributes across all five pages; removed lazy-load blank flashes on card/figure imagery.
+
 ## Construction decision support — 23 December 2026
 
 The BidWindow feature and [case study](../bidwindow.html) summarise completed research. The project is a research prototype. The examples use simulated cost units and days. No field savings, deployment, external audit or publication claim is made.
